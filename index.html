@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/style/main.css">
+    <title>Weather-App</title>
+</head>
+
+<body>
+
+    <div class="loader">
+        <div class="loader-item"></div>
+    </div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="nav__content container">
+                <a href="" class="nav__logo">
+                    <img src="./assets/icons/logo.svg" alt="">
+                    <span>vue weather</span>
+                </a>
+
+                <div class="nav__options">
+                    <button>
+                        <svg width="35" height="35" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip0_23_3)">
+                                <path
+                                    d="M17.6667 7.09792V27.7917C12.8396 27.7917 8.91667 23.9562 8.91667 19.2312C8.91667 16.9562 9.82083 14.8125 11.4687 13.1937L17.6667 7.09792ZM17.6667 3L9.42708 11.1083C7.3125 13.1937 6 16.0667 6 19.2312C6 25.575 11.2208 30.7083 17.6667 30.7083C24.1125 30.7083 29.3333 25.575 29.3333 19.2312C29.3333 16.0667 28.0208 13.1937 25.9062 11.1083L17.6667 3Z"
+                                    fill="#4793FF" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_23_3">
+                                    <rect width="35" height="35" fill="white" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </button>
+                    <input type="search" placeholder="Выбрать город">
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="main">
+        <section class="current">
+            <div class="current__content container">
+                <div class="current__content-item">
+                    <h2></h2>
+                    <p>Сегодня</p>
+                    <span class="time"></span>
+                    <span class="city">Город: Санкт-Петербург</span>
+                    <img src="" alt="" width="120px" height="120px">
+                </div>
+                <div class="current__content-item">
+                    <div class="current__content-item-data">
+                        <div class="current__content-item-data-icon">
+                            <img src="./assets/icons/temp.svg" alt="">
+                        </div>
+
+                        <span>Температура</span>
+                        <p>20° - ощущается как 17°</p>
+                    </div>
+                    <div class="current__content-item-data">
+                        <div class="current__content-item-data-icon">
+                            <img src="./assets/icons/pressure.svg" alt="">
+                        </div>
+
+                        <span>Давление </span>
+                        <p>765 мм ртутного столба - нормальное</p>
+                    </div>
+                    <div class="current__content-item-data">
+                        <div class="current__content-item-data-icon">
+                            <img src="./assets/icons/precipitation.svg" alt="">
+                        </div>
+
+                        <span>Осадки</span>
+                        <p>Без осадков</p>
+                    </div>
+                    <div class="current__content-item-data">
+                        <div class="current__content-item-data-icon">
+                            <img src="./assets/icons/wind.svg" alt="">
+                        </div>
+                        <span>Ветер</span>
+                        <p>3 м/с юго-запад - легкий ветер</p>
+                    </div>
+                    <img src="./assets/icons/decor.svg" alt="" class="decor">
+                </div>
+            </div>
+        </section>
+
+        <section class="daily">
+            <div class="daily__content container">
+                <div class="current__content-block-wrapp">
+
+
+
+                </div>
+            </div>
+        </section>
+        <div class="modal ">
+        
+        </div>
+
+
+    </main>
+
+
+    <script src="./assets/script/script.js"></script>
+</body>
+
+</html>
