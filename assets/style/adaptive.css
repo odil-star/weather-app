@@ -1,34 +1,54 @@
-@media screen and (max-width: 768px) {
+@media (max-width: 768px) {
     .container {
         width: 100%;
         padding: 0 15px;
     }
-    
-    .header, .footer {
+
+    .header,
+    .footer {
         padding: 10px;
     }
-    
-    .content {
+
+    /* .content {
         padding: 20px;
     }
-    
+     */
     .nav {
         display: flex;
         justify-content: space-between;
         align-items: center;
     }
+
     .current__content {
         display: flex;
         flex-direction: column;
         align-items: center;
     }
+
     .current__content-item {
         width: 100%;
     }
+
     .current__content-block-wrapp {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
-        gap: 20px;
     }
+}
+
+@media (max-width: 480px) {
+.daily {
+    display: none;
+}
+.current__content {
+    width: 100%;
+    text-align: center;
+    
+}
+.current__content-item {
+    width: 100%;
+}
+.nav__options input {
+    width: 100%;
+}
 }
